@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+h1, h2 {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  color: #333;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+  background-color: #000;
+}
+
+.hero-video {
+  width: 10%;
+  max-width: 60px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  width: 10%;
+  max-width: 80px;
+}
+
+.stats-section {
+  padding: 2rem;
+  background-color: #f0f0f0;
+}
+
+.stat-scroll-wrapper {
+  overflow-x: auto;
+  width: 100%;
+  padding-bottom: 1rem;
+}
+
+.stat-scroll-container {
+  display: flex;
+  gap: 1rem;
+  scroll-snap-type: x mandatory;
+  min-width: max-content;
+  padding: 1rem 0;
+}
+
+.stat-card {
+  flex: 0 0 300px;
+  background: #fff;
+  border-left: 5px solid #0078d4;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  scroll-snap-align: start;
+  transition: transform 0.3s ease, opacity 0.5s ease;
+  opacity: 0.5;
+}
+
+.stat-card.visible {
+  transform: scale(1.03);
+  opacity: 1;
+}
+
+.stat-card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+}
+
+.stat-card h3 {
+  margin-top: 0;
+  color: #0078d4;
+}
+
+.stat-card p {
+  font-size: 0.95rem;
+}
+
+.stat-card a {
+  color: #0078d4;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .stat-card {
+    flex: 0 0 80%;
+  }
+
+  .hero-overlay h1 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-card {
+    flex: 0 0 100%;
+  }
+
+  .stats-section {
+    padding: 1rem;
+  }
+}
